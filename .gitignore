@@ -1,1 +1,8 @@
 Results/
+runs/
+
+# Ignore all model weights
+*.pt
+
+# Except this model
+!best_v8n.pt
